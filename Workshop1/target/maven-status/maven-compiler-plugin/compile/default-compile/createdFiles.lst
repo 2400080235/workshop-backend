@@ -1,0 +1,14 @@
+com\klu\controller\FrontendController.class
+com\klu\controller\WorkshopController.class
+com\klu\entity\User.class
+com\klu\service\UserService.class
+com\klu\entity\Workshop.class
+com\klu\service\RegistrationService.class
+com\klu\repository\UserRepository.class
+com\klu\controller\RegistrationController.class
+com\klu\controller\UserController.class
+com\klu\repository\WorkshopRepository.class
+com\klu\service\WorkshopService.class
+com\klu\entity\Registration.class
+com\klu\repository\RegistrationRepository.class
+com\klu\Workshop1Application.class
